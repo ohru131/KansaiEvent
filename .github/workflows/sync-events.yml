@@ -1,6 +1,6 @@
 name: Sync events.json from Drive
 
-# 毎朝10:30 (JST) に Google Drive 上の最新 events.json を取り込み、
+# 毎朝7:30 (JST) に Google Drive 上の最新 events.json を取り込み、
 # 内容が変わっていればコミットし、GitHub Pages へデプロイする。
 # Drive 側の更新は、毎日09:44 (JST) の同期ジョブが先に行っている前提。
 # デプロイは変更の有無にかかわらず毎回行う（コミット済み・未デプロイの
@@ -27,7 +27,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Re-run 時も古い SHA ではなくブランチ先端を取得する（push 拒否対策）
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - name: Download latest events.json from Google Drive
         run: |
@@ -44,7 +47,13 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add events.json
             git commit -m "events.json を Drive の最新データに同期"
-            git push
+            # 実行中に main が進んでいても取り込んでから push（競合時は Drive 側を優先）
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+              echo "push 失敗（${i}回目）、リトライ"
+              sleep 5
+            done
+            exit 1
           fi
 
       - name: Prepare site
