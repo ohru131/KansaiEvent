@@ -1,14 +1,19 @@
 name: Sync events.json from Drive
 
-# 毎朝7:30 (JST) に Google Drive 上の最新 events.json を取り込み、
+# 毎朝 Google Drive 上の最新 events.json を取り込み、
 # 内容が変わっていればコミットし、GitHub Pages へデプロイする。
-# Drive 側の更新は、毎日09:44 (JST) の同期ジョブが先に行っている前提。
+# Drive 側は毎朝6:30 (JST) 頃に更新される（events.json の updatedAt 実績）。
 # デプロイは変更の有無にかかわらず毎回行う（コミット済み・未デプロイの
 # 状態を取り残さないため）。実行中のランは後続ランで取り消さない。
 
 on:
+  # GitHub の schedule は数時間遅延・欠落することがあるため複数枠で実行する。
+  # 混雑する毎時0分・30分は避ける。変更が無ければコミットはされない。
   schedule:
-    - cron: "30 22 * * *" # 7:30 JST
+    - cron: "41 21 * * *" # 6:41 JST
+    - cron: "17 23 * * *" # 8:17 JST
+    - cron: "47 1 * * *"  # 10:47 JST
+    - cron: "23 4 * * *"  # 13:23 JST
   workflow_dispatch:
 
 permissions:
