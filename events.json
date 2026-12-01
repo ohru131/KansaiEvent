@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T21:38:41.402Z",
-  "total": 289,
+  "updatedAt": "2026-11-30T21:31:34.318Z",
+  "total": 294,
   "genres": [
     "IT勉強会",
     "アート",
@@ -43,7 +43,6 @@
     "サイエンスカフェ伊丹",
     "テマヒマ",
     "京都大学",
-    "京都大学 公式",
     "京都大学・京都リサーチパーク",
     "京都市",
     "京都市・京都高度技術研究所",
@@ -202,97 +201,6 @@
       "id": 458
     },
     {
-      "title": "≪女性主催≫京都で朝活!読書会",
-      "date": "2026-11-30",
-      "start": "07:30",
-      "end": "08:30",
-      "venue": "星乃珈琲店 アスティ京都店",
-      "fee": "無料",
-      "genre": "読書会",
-      "source": "こくちーずプロ",
-      "url": "https://www.kokuchpro.com/event/85be5ba4ad5fe38f24fc3bc17fd2b119/3948793/",
-      "id": 1148,
-      "added": "2026-11-30"
-    },
-    {
-      "title": "十三重塔！？紅葉が美しい談山神社ハイキング",
-      "date": "2026-11-30",
-      "start": "08:00",
-      "end": "14:30",
-      "venue": "JR桜井駅改札口",
-      "fee": "1,500円（別途1,200円：拝観料・バス代）",
-      "genre": "ハイキング",
-      "source": "KANSAI HIKERS",
-      "url": "https://kansai-hikers.com/course/4727/",
-      "id": 768,
-      "added": "2026-11-17"
-    },
-    {
-      "title": "11/30 覚醒セミナー「純粋な4次元を学ぶ」大阪府枚方市くずは 3000円 覚醒案内人カノープス",
-      "date": "2026-11-30",
-      "start": "13:00",
-      "end": "16:00",
-      "venue": "カノープスマインドフルネス研究所（枚方市楠葉面取町2-12-2）",
-      "fee": "3,000円",
-      "genre": "講座・セミナー",
-      "source": "Facebook",
-      "url": "https://www.facebook.com/events/1686994676386239/",
-      "id": 861,
-      "added": "2026-11-18"
-    },
-    {
-      "title": "【MIAI】製造業社会インフラAI協会 設立記者発表会＆オープニングMeetup",
-      "date": "2026-11-30",
-      "start": "18:00",
-      "end": "20:45",
-      "venue": "MUIC Kansai（大阪市中央区伏見町3-6-3 三菱UFJ信託銀行大阪ビル1F）",
-      "fee": "無料",
-      "genre": "交流会",
-      "source": "TECH PLAY",
-      "url": "https://techplay.jp/event/1000472",
-      "id": 1100,
-      "added": "2026-11-28"
-    },
-    {
-      "title": "ビジネスセミナー2026 第4回「0.01秒を追い続けた私が考える進化の条件」（朝原宣治氏）",
-      "date": "2026-11-30",
-      "start": "18:30",
-      "end": "20:30",
-      "venue": "京都大学 吉田キャンパス",
-      "fee": "無料",
-      "genre": "講座・セミナー",
-      "source": "京都大学 公式",
-      "url": "https://www.kyoto-u.ac.jp/ja/event/2026-10-21-0",
-      "id": 900,
-      "added": "2026-11-19"
-    },
-    {
-      "title": "In OSAKA（Face-to-face class) JAPANESE & LANGUAGE EXCHANGE GROUP!",
-      "date": "2026-11-30",
-      "start": "19:00",
-      "end": "21:00",
-      "venue": "大阪市立生涯学習センター",
-      "fee": "言語交換275円/回",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/rinxs-online-japanese-and-language-exchange-group/events/317220292/",
-      "id": 704,
-      "added": "2026-11-17"
-    },
-    {
-      "title": "Board Game Night: Language Exchange / ボードゲームナイト 言語交換",
-      "date": "2026-11-30",
-      "start": "19:00",
-      "end": "21:00",
-      "venue": "Cloud Infinity（大阪市西区新町1-7-22 ライオンズビル四ツ橋702）",
-      "fee": "1,000円",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/sakai-weekend-fun-meetup-group/events/317201272/",
-      "id": 1115,
-      "added": "2026-11-28"
-    },
-    {
       "title": "信貴山朝護孫子寺へ 紅葉とみかん狩りハイキング",
       "date": "2026-12-01",
       "start": "09:30",
@@ -384,6 +292,19 @@
       "added": "2026-11-23"
     },
     {
+      "title": "Jpn & Eng! Lg.x in Umeda 梅田で言語交換！",
+      "date": "2026-12-01",
+      "start": "19:00",
+      "end": "21:00",
+      "venue": "大阪駅前第2ビル5F（大阪市立総合生涯学習センター）",
+      "fee": "500円",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/marmelo/events/317379889/",
+      "id": 1190,
+      "added": "2026-12-01"
+    },
+    {
       "title": "Copilotでマーケ実践！プレゼン・画像・動画・SNS投稿を作る30分",
       "date": "2026-12-01",
       "start": "19:30",
@@ -395,6 +316,19 @@
       "url": "https://hannari-python.connpass.com/event/412487/",
       "id": 1031,
       "added": "2026-11-24"
+    },
+    {
+      "title": "🇦🇺🇨🇦 Osaka Language Exchange 🇯🇵Meet & Chat English Pub 英語＆日本語 言語交換会 梅田",
+      "date": "2026-12-01",
+      "start": "19:45",
+      "end": "21:30",
+      "venue": "HUB梅田茶屋町店 2F",
+      "fee": "650円〜1,500円（予約方法による）",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/make-friends-kansai/events/316793011/",
+      "id": 1191,
+      "added": "2026-12-01"
     },
     {
       "title": "さようなら豊臣兄弟！最後の聖地巡礼「大和郡山城」【平日開催】",
@@ -968,6 +902,19 @@
       "added": "2026-11-18"
     },
     {
+      "title": "Osaka artist & Designers. Creative Jam #145 Café lexcel【Yodoyabashi】",
+      "date": "2026-12-04",
+      "start": "18:00",
+      "end": "21:00",
+      "venue": "café lexcel（淀屋橋）",
+      "fee": "参加費不明（ドリンク1杯注文必須）",
+      "genre": "アート",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/osaka-artists-and-designers-meetup/events/317577508/",
+      "id": 1192,
+      "added": "2026-12-01"
+    },
+    {
       "title": "【DX Dojo Eng. Club】判断特化型AI (Jev etc.) で遊んでみよう！",
       "date": "2026-12-04",
       "start": "18:30",
@@ -1496,6 +1443,19 @@
       "added": "2026-11-24"
     },
     {
+      "title": "🌐🇯🇵🇰🇷 大阪日韓言語交流会 ✨ 오사카 한일 교류모임 【Japanese&Korean Language Exchange】",
+      "date": "2026-12-05",
+      "start": "14:30",
+      "end": "16:00",
+      "venue": "MIT COFFEE（大阪市中央区南本町3-6-3）",
+      "fee": "500円＋1ドリンク",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/osakacollective_events/events/317235417/",
+      "id": 1193,
+      "added": "2026-12-01"
+    },
+    {
       "title": "未来を変える働き方講座",
       "date": "2026-12-05",
       "start": "15:00",
@@ -1789,6 +1749,19 @@
       "url": "https://www.kokuchpro.com/event/363a791214cfe75634b11943addb8be9/",
       "id": 1164,
       "added": "2026-11-30"
+    },
+    {
+      "title": "Twenty cross",
+      "date": "2026-12-06",
+      "start": "11:00",
+      "end": "17:00",
+      "venue": "新神戸駅（地下鉄）",
+      "fee": "200円",
+      "genre": "ハイキング",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/hiking-in-kobe/events/317604569/",
+      "id": 1194,
+      "added": "2026-12-01"
     },
     {
       "title": "Let's Chat in English Make Friends at Umeda, Osaka Cafe 【梅田カフェ会】英語で国際交流",
@@ -2409,6 +2382,19 @@
       "id": 179
     },
     {
+      "title": "【QBコラボ PITCH】Shining Startup×MorningMeetup＜防災テック特集＞防災・レジリエンス共創ピッチ～災害に強い社会インフラの未来をつくる～",
+      "date": "2026-12-10",
+      "start": "17:30",
+      "end": "20:00",
+      "venue": "QUINTBRIDGE 1F メインステージ",
+      "fee": "無料",
+      "genre": "講座・セミナー",
+      "source": "QUINTBRIDGE",
+      "url": "https://www.quintbridge.jp/program/detail/202611180900.html",
+      "id": 1195,
+      "added": "2026-12-01"
+    },
+    {
       "title": "読書会『エトロフの恋』",
       "date": "2026-12-11",
       "start": "10:15",
@@ -2624,6 +2610,19 @@
       "url": "https://www.kokuchpro.com/event/91b7584bbb1789c0c07a7f84c1741d51/",
       "id": 1176,
       "added": "2026-11-30"
+    },
+    {
+      "title": "Ikoma mountain year end hike tour⛰️",
+      "date": "2026-12-12",
+      "start": "10:30",
+      "end": "16:30",
+      "venue": "近鉄新石切駅",
+      "fee": "無料（寄付制）",
+      "genre": "ハイキング",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/meetup-group-dhsxqeeq/events/316649614/",
+      "id": 1196,
+      "added": "2026-12-01"
     },
     {
       "title": "🍁Tennozan: History, Bamboo Forest, Waterfall, Distillery Walk(Autumn Leaves)🍁",
@@ -2877,6 +2876,19 @@
       "added": "2026-11-30"
     },
     {
+      "title": "【リスケ】竜王山で初冬ハイキング🍂Rescheduled：Early Winter Sunday Hike at Mt. Ryuozan in Osaka✨",
+      "date": "2026-12-13",
+      "start": "09:30",
+      "end": "17:30",
+      "venue": "JR茨木駅",
+      "fee": "無料",
+      "genre": "ハイキング",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/kiog-kansai-international-outdoor-gathering/events/317406396/",
+      "id": 1197,
+      "added": "2026-12-01"
+    },
+    {
       "title": "関西ランブラーズ12月ハイキングKansai Ramblers December Hike!~Hiking, Minoh Falls",
       "date": "2026-12-13",
       "start": "09:50",
@@ -2926,6 +2938,19 @@
       "url": "https://www.kokuchpro.com/event/011e7d20f11f6b769622f0f18f2b068e/",
       "id": 1184,
       "added": "2026-11-30"
+    },
+    {
+      "title": "【エキスパート講座】ストラクチャード・コンサルタント（2日間講座）",
+      "date": "2026-12-13",
+      "start": "10:00",
+      "end": "12:00",
+      "venue": "オンライン（Zoom）",
+      "fee": "33,000円",
+      "genre": "講座・セミナー",
+      "source": "Doorkeeper",
+      "url": "https://web-mining.doorkeeper.jp/events/200581",
+      "id": 1198,
+      "added": "2026-12-01"
     },
     {
       "title": "Nunobiki Herb Garden & Xmas Market Scenic Hike & 4 Waterfalls in Kobe",
@@ -3002,6 +3027,19 @@
       "url": "https://www.facebook.com/events/2952582591770049/",
       "id": 1147,
       "added": "2026-11-29"
+    },
+    {
+      "title": "夜のオンライン哲学カフェ「信じる」",
+      "date": "2026-12-13",
+      "start": "時刻未定",
+      "end": "時刻未定",
+      "venue": "オンライン",
+      "fee": "参加費不明",
+      "genre": "哲学対話",
+      "source": "カフェフィロ",
+      "url": "https://makro2.jp/events/event/makro2-3439/",
+      "id": 1199,
+      "added": "2026-12-01"
     },
     {
       "title": "インドを活用したイノベーション・新規事業の進め方 ～テランガナ州のイノベーション支援機関と先行企業に学ぶ、新たな成長とスケールの機会～",
@@ -3481,6 +3519,19 @@
       "added": "2026-11-21"
     },
     {
+      "title": "社会教育連続セミナーが1月からスタート！【エンタク内限定・0回目やります】",
+      "date": "2026-12-22",
+      "start": "20:00",
+      "end": "21:30",
+      "venue": "オンライン（Zoom）",
+      "fee": "無料",
+      "genre": "講座・セミナー",
+      "source": "エンタク",
+      "url": "https://entaku.school-voice-pj.org/events/71bd857dc16d",
+      "id": 1189,
+      "added": "2026-12-01"
+    },
+    {
       "title": "読書会『月の立つ林で』",
       "date": "2026-12-24",
       "start": "15:00",
@@ -3649,6 +3700,19 @@
       "url": "https://entaku.school-voice-pj.org/events/e26d9378ad4f",
       "id": 956,
       "added": "2026-11-21"
+    },
+    {
+      "title": "今日は深い話をしよう　～\"今\"の子どもたちについて～",
+      "date": "2026-12-30",
+      "start": "20:30",
+      "end": "23:00",
+      "venue": "オンライン（Zoom）",
+      "fee": "無料",
+      "genre": "教育",
+      "source": "エンタク",
+      "url": "https://entaku.school-voice-pj.org/events/eb6ddec3b851",
+      "id": 1188,
+      "added": "2026-12-01"
     },
     {
       "title": "KOINの森 アイデア相談窓口（杉原 惠 氏）",
