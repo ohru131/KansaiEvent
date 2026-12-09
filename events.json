@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T21:37:43.193Z",
-  "total": 315,
+  "updatedAt": "2026-12-09T21:37:50.933Z",
+  "total": 306,
   "genres": [
     "IT勉強会",
     "アート",
@@ -20,7 +20,6 @@
   "sources": [
     "ASTEM",
     "Doorkeeper",
-    "FabCafe Kyoto",
     "FabCafe Osaka",
     "Facebook",
     "H1法話グランプリ公式サイト",
@@ -59,6 +58,7 @@
     "大阪府",
     "大阪自然環境保全協会",
     "大阪青雲会",
+    "島村楽器",
     "本屋大学",
     "東大寺公式サイト",
     "枚方市立生涯学習交流センター",
@@ -206,226 +206,6 @@
       "source": "connpass",
       "url": "https://aihacklabo.connpass.com/event/412154/",
       "id": 458
-    },
-    {
-      "title": "12/9(水) 初冬の再度山グルメハイキング",
-      "date": "2026-12-09",
-      "start": "09:00",
-      "end": "15:30",
-      "venue": "新神戸駅",
-      "fee": "5,500円",
-      "genre": "ハイキング",
-      "source": "Facebook",
-      "url": "https://www.facebook.com/events/1699690281089496/",
-      "id": 1138,
-      "added": "2026-11-29"
-    },
-    {
-      "title": "戦争遺跡の地下壕巡る、奇勝「屯鶴峯」ハイキング",
-      "date": "2026-12-09",
-      "start": "09:00",
-      "end": "12:45",
-      "venue": "近鉄二上駅改札口",
-      "fee": "2000円",
-      "genre": "ハイキング",
-      "source": "KANSAI HIKERS",
-      "url": "https://kansai-hikers.com/course/4764/",
-      "id": 1172,
-      "added": "2026-11-30"
-    },
-    {
-      "title": "はじめてのグリーンウッドワーク 斧とナイフの基礎講座＆木のスプーンづくり体験 大阪府能勢町",
-      "date": "2026-12-09",
-      "start": "10:00",
-      "end": "17:00",
-      "venue": "cafe soto（大阪府能勢町）",
-      "fee": "8,500円（税込）",
-      "genre": "ワークショップ",
-      "source": "モンベル・アウトドア・チャレンジ",
-      "url": "https://event.montbell.jp/plan/?event_no=G27NG1",
-      "id": 1349,
-      "added": "2026-12-06"
-    },
-    {
-      "title": "こどもの性被害を未然に防ぐために",
-      "date": "2026-12-09",
-      "start": "10:30",
-      "end": "12:00",
-      "venue": "港区民センター6階 第1集会室",
-      "fee": "参加費不明",
-      "genre": "講座・セミナー",
-      "source": "大阪市立図書館",
-      "url": "https://www.oml.city.osaka.lg.jp/key/2026/56_2026110401.html",
-      "id": 1063,
-      "added": "2026-11-25"
-    },
-    {
-      "title": "【龍谷アカデミックプラザ】日本の仏教美術を学ぶ－仏教美術の見方と思想的背景－（第1回）",
-      "date": "2026-12-09",
-      "start": "11:00",
-      "end": "12:30",
-      "venue": "龍谷大学（京都市伏見区深草塚本町67）",
-      "fee": "7,920円（全4回分・対面／オンライン同額）",
-      "genre": "仏教",
-      "source": "マナパス",
-      "url": "https://manapass.mext.go.jp/portal/course/detail/pro04adm26com01sch01/10454282/",
-      "id": 1267,
-      "added": "2026-12-03"
-    },
-    {
-      "title": "AI活用で変わる明日からできる経営術 第3回",
-      "date": "2026-12-09",
-      "start": "17:00",
-      "end": "19:30",
-      "venue": "京都経済センター3階 KOIN",
-      "fee": "無料",
-      "genre": "講座・セミナー",
-      "source": "KOIN",
-      "url": "https://open.kyoto/calendar/65051/",
-      "id": 1082,
-      "added": "2026-11-26"
-    },
-    {
-      "title": "自社のアセットで拓く、新たな市場 ロンジェビティ・ヘルスケア共創セッション",
-      "date": "2026-12-09",
-      "start": "17:00",
-      "end": "19:00",
-      "venue": "QUINTBRIDGE 1階カフェ前",
-      "fee": "無料",
-      "genre": "講座・セミナー",
-      "source": "QUINTBRIDGE",
-      "url": "https://www.quintbridge.jp/event/detail/202611201345.html",
-      "id": 1106,
-      "added": "2026-11-28"
-    },
-    {
-      "title": "といぽん〜絵本からはじまる哲学対話 テーマ『違うまま、ともに。』",
-      "date": "2026-12-09",
-      "start": "18:00",
-      "end": "19:30",
-      "venue": "Conteur 絵本カフェ＆バー（大阪市中央区）",
-      "fee": "2,100円（ケーキ/キッシュ＋ドリンク付き）",
-      "genre": "哲学対話",
-      "source": "Peatix",
-      "url": "https://peatix.com/event/5264914",
-      "id": 546
-    },
-    {
-      "title": "AWS re:Invent ふりかえり勉強会「クラスメソッド re:Growth 2026 大阪」",
-      "date": "2026-12-09",
-      "start": "18:00",
-      "end": "21:00",
-      "venue": "クラスメソッド株式会社 大阪オフィス（大阪府大阪市中央区伏見町3丁目6番3号 三菱UFJ信託銀行大阪ビル 8F）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://classmethod.connpass.com/event/409286/",
-      "id": 1083,
-      "added": "2026-11-26"
-    },
-    {
-      "title": "【12/9】我逢人｜人との出逢いで人生に彩りを｜Japanese & English Language Exchange",
-      "date": "2026-12-09",
-      "start": "18:00",
-      "end": "20:00",
-      "venue": "Cafe Neighbors（京都市中京区壬生坊城町47-5）",
-      "fee": "500円（＋1ドリンク別）",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/%E4%BA%AC%E9%83%BD%E3%81%95%E3%82%93%E3%81%BD-%E5%9B%BD%E9%9A%9B%E4%BA%A4%E6%B5%81-gahojin/events/317481876/",
-      "id": 1373,
-      "added": "2026-12-07"
-    },
-    {
-      "title": "【12/9】京都で友達をつくる夜カフェ｜Japanese & English Language Exchange",
-      "date": "2026-12-09",
-      "start": "18:00",
-      "end": "20:00",
-      "venue": "Cafe Neighbors",
-      "fee": "500円",
-      "genre": "語学交流",
-      "source": "Peatix",
-      "url": "https://peatix.com/us/event/5270306",
-      "id": 1404,
-      "added": "2026-12-08"
-    },
-    {
-      "title": "ソフトウェアを書く、その手前で。",
-      "date": "2026-12-09",
-      "start": "18:30",
-      "end": "19:30",
-      "venue": "コミュニティスペース5.6（大阪市北区本庄東1-18-8）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://dxdojo.connpass.com/event/414348/",
-      "id": 1229,
-      "added": "2026-12-02"
-    },
-    {
-      "title": "【京都・四条/五条】5分LT＋もくもく会｜みやこでIT × Digital Nomad Kyoto @ THE-IF",
-      "date": "2026-12-09",
-      "start": "19:00",
-      "end": "21:00",
-      "venue": "THE-IF",
-      "fee": "1,000円",
-      "genre": "作業会",
-      "source": "connpass",
-      "url": "https://mit.connpass.com/event/414080/",
-      "id": 1065,
-      "added": "2026-11-25"
-    },
-    {
-      "title": "【大阪】KANSAI AI PUB（関西×人工知能×場）2026/12/09 #AIMTG",
-      "date": "2026-12-09",
-      "start": "19:45",
-      "end": "22:00",
-      "venue": "コミュニティスペース5.6（大阪市北区本庄東1-18-8）",
-      "fee": "一般500円（学生無料）",
-      "genre": "交流会",
-      "source": "connpass",
-      "url": "https://deep-learning-osaka.connpass.com/event/412837/",
-      "id": 1084,
-      "added": "2026-11-26"
-    },
-    {
-      "title": "こんばんは寄席 by 桂枝之進",
-      "date": "2026-12-09",
-      "start": "20:00",
-      "end": "21:00",
-      "venue": "FabCafe Kyoto (MTRL KYOTO)",
-      "fee": "¥1,500（ワンドリンク付）",
-      "genre": "アート",
-      "source": "FabCafe Kyoto",
-      "url": "https://fabcafe.com/jp/events/kyoto/goodevening_yose/",
-      "id": 1064,
-      "added": "2026-11-25"
-    },
-    {
-      "title": "AIミーティング 2026/12/09 #セキュリティ #MCP",
-      "date": "2026-12-09",
-      "start": "20:00",
-      "end": "21:30",
-      "venue": "オンライン",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://osaka-driven-dev.connpass.com/event/412836/",
-      "id": 1085,
-      "added": "2026-11-26"
-    },
-    {
-      "title": "12/9(wed)テリー＆セシル in 京都",
-      "date": "2026-12-09",
-      "start": "20:00",
-      "end": "23:00",
-      "venue": "カフェ・ルンビータ",
-      "fee": "WS&パーティ15,000円／パーティのみ前売6,000円",
-      "genre": "ワークショップ",
-      "source": "Facebook",
-      "url": "https://www.facebook.com/events/1706866984372841/",
-      "id": 1139,
-      "added": "2026-11-29"
     },
     {
       "title": "紅葉美しい箕面大滝と勝ち運の寺、勝尾寺ハイキング",
@@ -618,6 +398,19 @@
       "url": "https://peatix.com/event/5273677",
       "id": 1342,
       "added": "2026-12-06"
+    },
+    {
+      "title": "ウクレレサークル Hau'oli（ハウオリ）",
+      "date": "2026-12-11",
+      "start": "13:00",
+      "end": "14:00",
+      "venue": "島村楽器 ららぽーと堺店",
+      "fee": "参加費不明",
+      "genre": "音楽",
+      "source": "島村楽器",
+      "url": "https://www.shimamura.co.jp/update/shops/lsakai/accessories/113710/",
+      "id": 1437,
+      "added": "2026-12-10"
     },
     {
       "title": "ＫＤ探求京都対面クラス",
@@ -1738,6 +1531,19 @@
       "added": "2026-12-02"
     },
     {
+      "title": "2026 12月「みらいゆ健康法」大阪講演会",
+      "date": "2026-12-13",
+      "start": "13:00",
+      "end": "16:00",
+      "venue": "みらいゆ研修センター",
+      "fee": "2,000円",
+      "genre": "講座・セミナー",
+      "source": "Peatix",
+      "url": "https://peatix.com/event/5164011",
+      "id": 1438,
+      "added": "2026-12-10"
+    },
+    {
       "title": "【講座】もっと知りたい小林一三2026",
       "date": "2026-12-13",
       "start": "13:30",
@@ -2124,6 +1930,19 @@
       "url": "https://utajima-digital-meetup.connpass.com/event/414060/",
       "id": 1256,
       "added": "2026-12-02"
+    },
+    {
+      "title": "2026.12.15_在日本尋找臺灣美術 #2 — 神戶篇 / Searching for Taiwanese Art in Japan 2: Kobe / 日本で台湾美術を探す #2 — 神戸編",
+      "date": "2026-12-15",
+      "start": "13:00",
+      "end": "16:00",
+      "venue": "Kobe（神戸市、兵庫県）",
+      "fee": "5,000円",
+      "genre": "アート",
+      "source": "Luma",
+      "url": "https://luma.com/whenl7kn",
+      "id": 1439,
+      "added": "2026-12-10"
     },
     {
       "title": "大阪公立大学スマート社会研修 公開セミナー",
@@ -2658,6 +2477,19 @@
       "added": "2026-12-09"
     },
     {
+      "title": "【残席4名】カンデジ忘年会2026年 関西デジタルコンテンツ事業協同組合",
+      "date": "2026-12-17",
+      "start": "19:30",
+      "end": "21:30",
+      "venue": "ダイナミックキッチン＆バー 燦－SUN－ ヒルトンプラザウエスト店（大阪府大阪市北区梅田2-2-2 ヒルトンプラザウエスト6階）",
+      "fee": "10,000円（税込・飲み放題付き）",
+      "genre": "交流会",
+      "source": "Doorkeeper",
+      "url": "https://kandigi.doorkeeper.jp/events/200652",
+      "id": 1440,
+      "added": "2026-12-10"
+    },
+    {
       "title": "KOINの森 アイデア相談窓口（日本政策金融公庫 下田 菜月 氏）",
       "date": "2026-12-18",
       "start": "09:00",
@@ -2964,6 +2796,19 @@
       "added": "2026-12-09"
     },
     {
+      "title": "12/19-20 キャッシュフローMG研修",
+      "date": "2026-12-19",
+      "start": "10:00",
+      "end": "19:00",
+      "venue": "株式会社be.love.company.セミナールーム（神戸市中央区元町通3丁目9-8 マスヤパルパローレビル3階）",
+      "fee": "一般 38,000円（前払い）／ビーラブクラブ会員 35,000円（前払い）",
+      "genre": "講座・セミナー",
+      "source": "Doorkeeper",
+      "url": "https://belove.doorkeeper.jp/events/194027",
+      "id": 1441,
+      "added": "2026-12-10"
+    },
+    {
       "title": "稲荷山ハイキング&忘年会 Mt. Inari Hiking & Year-End Party",
       "date": "2026-12-19",
       "start": "10:15",
@@ -3103,6 +2948,19 @@
       "url": "https://salesforce-saturday-osaka-kyobashi.connpass.com/event/411654/",
       "id": 1389,
       "added": "2026-12-07"
+    },
+    {
+      "title": "【サーキュラービジネスデザインスクール京都】最終成果発表・交流会",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "18:00",
+      "venue": "KOIN（京都経済センター3階）",
+      "fee": "無料",
+      "genre": "講座・セミナー",
+      "source": "KOIN",
+      "url": "https://cbdskyoto2026-demoday.peatix.com/",
+      "id": 1442,
+      "added": "2026-12-10"
     },
     {
       "title": "姫路IT系勉強会 2026.12",
@@ -3431,6 +3289,19 @@
       "added": "2026-12-08"
     },
     {
+      "title": "Coffee & Boogies | Daytime DJ Sets in Osaka",
+      "date": "2026-12-20",
+      "start": "10:00",
+      "end": "13:00",
+      "venue": "escapé LODGE and ESPRESSO（大阪）",
+      "fee": "1,500円（事前）／当日2,000円",
+      "genre": "音楽",
+      "source": "Luma",
+      "url": "https://luma.com/miyrq5ig",
+      "id": 1443,
+      "added": "2026-12-10"
+    },
+    {
       "title": "《クリスマスマーケット》12/19＆20 1時間でつくる、かご編みワークショップ",
       "date": "2026-12-20",
       "start": "11:00",
@@ -3658,7 +3529,7 @@
     {
       "title": "エンジン1期｜誰もが過ごしやすい学校づくり〜民主的でインクルーシブな環境をめざして〜（2026年4月〜12月の長期プログラム）",
       "date": "2026-12-21",
-      "start": "",
+      "start": null,
       "end": null,
       "venue": "オンライン",
       "fee": "6,000円（別途 月額1,000円）",
@@ -4006,6 +3877,19 @@
       "url": "https://entaku.school-voice-pj.org/events/ad2ff6a486b6",
       "id": 1213,
       "added": "2026-12-02"
+    },
+    {
+      "title": "【年末年始企画】今年の振り返り投稿を書こう！2026年 ＆ 2027年度の抱負を書こう！（2026/12/11〜2027/01/11）",
+      "date": "2027-01-11",
+      "start": "18:00",
+      "end": "23:00",
+      "venue": "家でもcafeでも職場でも",
+      "fee": "無料",
+      "genre": "交流会",
+      "source": "エンタク",
+      "url": "https://entaku.school-voice-pj.org/events/82f61e75329e",
+      "id": 1436,
+      "added": "2026-12-10"
     },
     {
       "title": "KOINの森 アイデア相談窓口（杉原 惠 氏）",
