@@ -19,11 +19,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  sync-and-deploy:
+  sync:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       # Re-run 時も古い SHA ではなくブランチ先端を取得する（push 拒否対策）
       - uses: actions/checkout@v7
@@ -66,5 +63,14 @@ jobs:
           path: _site
           include-hidden-files: true # .nojekyll を含める（v4以降は既定で除外）
 
+  # アップロード直後は artifact 一覧に反映されず deploy-pages が
+  # "No artifacts named github-pages" で失敗することがあるため、ジョブを分ける
+  deploy:
+    needs: sync
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
