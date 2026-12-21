@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T21:29:51.948Z",
-  "total": 123,
+  "updatedAt": "2026-12-21T21:31:39.202Z",
+  "total": 122,
   "genres": [
     "IT勉強会",
     "アート",
@@ -11,7 +11,6 @@
     "作業会",
     "哲学対話",
     "教育",
-    "自然観察",
     "語学交流",
     "読書会",
     "講座・セミナー",
@@ -27,18 +26,19 @@
     "KOIN",
     "Meetup",
     "Peatix",
-    "QUINTBRIDGE",
     "TECH PLAY",
     "connpass",
     "こくちーずプロ",
     "まちライブラリー",
+    "ウッドデザインパーク京都-彩-",
     "エンタク",
+    "サンガ新社",
+    "トレイルステーション神戸（トレコ）",
     "京都産業大学",
     "京都精華大学",
     "公式ページ（日蓮宗）",
     "大垣書店",
-    "大阪市立図書館",
-    "大阪自然環境保全協会"
+    "大阪市立図書館"
   ],
   "events": [
     {
@@ -172,149 +172,6 @@
       "source": "connpass",
       "url": "https://aihacklabo.connpass.com/event/412154/",
       "id": 458
-    },
-    {
-      "title": "エンジン1期｜誰もが過ごしやすい学校づくり〜民主的でインクルーシブな環境をめざして〜（2026年4月〜12月の長期プログラム）",
-      "date": "2026-12-21",
-      "start": null,
-      "end": null,
-      "venue": "オンライン",
-      "fee": "6,000円（別途 月額1,000円）",
-      "genre": "教育",
-      "source": "エンタク",
-      "url": "https://entaku.school-voice-pj.org/events/5b087b9a9ae6",
-      "id": 949,
-      "added": "2026-11-21"
-    },
-    {
-      "title": "大人のくつろぎスペース 本の森",
-      "date": "2026-12-21",
-      "start": "13:30",
-      "end": "14:30",
-      "venue": "阿倍野図書館 多目的室",
-      "fee": "無料",
-      "genre": "読書会",
-      "source": "大阪市立図書館",
-      "url": "https://www.oml.city.osaka.lg.jp/key/2026/68_2026112402.html",
-      "id": 1537,
-      "added": "2026-12-16"
-    },
-    {
-      "title": "Bonaventure教授キュレーション講義「不安定な時代における実践/その可能性と限界（キュレーションについて）」",
-      "date": "2026-12-21",
-      "start": "14:00",
-      "end": "16:00",
-      "venue": "京都市立芸術大学 C棟4階 講義室10",
-      "fee": "無料",
-      "genre": "講座・セミナー",
-      "source": "Peatix",
-      "url": "https://peatix.com/event/4675614",
-      "id": 1538,
-      "added": "2026-12-16"
-    },
-    {
-      "title": "日本語で話そう❗️Speak Japanese every Monday!",
-      "date": "2026-12-21",
-      "start": "18:00",
-      "end": "20:00",
-      "venue": "Cafe Neighbors（京都市中京区壬生坊城町47-5）",
-      "fee": "200円（＋1オーダー）",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/ja-jp/kyoto-international-friends-meetup-group/events/xqskbvyjcqbcc/",
-      "id": 1568,
-      "added": "2026-12-20"
-    },
-    {
-      "title": "カイシャサカバ vol.8 with QUINTBRIDGE",
-      "date": "2026-12-21",
-      "start": "18:30",
-      "end": "20:30",
-      "venue": "QUINTBRIDGE 2階",
-      "fee": "無料",
-      "genre": "交流会",
-      "source": "Peatix",
-      "url": "https://peatix.com/event/5277650",
-      "id": 1430,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "第23回AI勉強会「スナックAI」（大阪開催）",
-      "date": "2026-12-21",
-      "start": "18:30",
-      "end": "20:30",
-      "venue": "ワーキングスペースROUGHLABOTECH扇町（大阪府大阪市北区末広町3-21 扇町センタービル707）",
-      "fee": "ゲスト1000円（会場払い）",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://kansai-ai-co.connpass.com/event/415724/",
-      "id": 1458,
-      "added": "2026-12-12"
-    },
-    {
-      "title": "カイシャサカバ vol.8 @QUINTBRIDGE 〜社会課題解決事業に挑むイノベーターの生き方に学ぶ〜",
-      "date": "2026-12-21",
-      "start": "18:30",
-      "end": "20:30",
-      "venue": "QUINTBRIDGE 2階（大阪市都島区東野田町4-15-82）",
-      "fee": "無料（軽食・ドリンク付き）",
-      "genre": "交流会",
-      "source": "QUINTBRIDGE",
-      "url": "https://www.quintbridge.jp/event/detail/202612020703.html",
-      "id": 1554,
-      "added": "2026-12-18"
-    },
-    {
-      "title": "夢洲の未来の自然環境のために",
-      "date": "2026-12-21",
-      "start": "19:00",
-      "end": "20:30",
-      "venue": "オンライン（Zoom）",
-      "fee": "無料",
-      "genre": "自然観察",
-      "source": "大阪自然環境保全協会",
-      "url": "https://nature.or.jp/action/yumeshimamirai/",
-      "id": 1429,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "JAWS-UG AI-DLC #04：AI-DLC勉強会 Raja SP 来阪記念スペシャル",
-      "date": "2026-12-21",
-      "start": "19:00",
-      "end": "21:00",
-      "venue": "エムオーテックス株式会社（MOTEX）2F・3Fホール（大阪市淀川区西中島5-12-12）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://jawsug-aidlc.connpass.com/event/415872/",
-      "id": 1505,
-      "added": "2026-12-15"
-    },
-    {
-      "title": "Scrum Masters Night! in OSAKA（オンサイト）",
-      "date": "2026-12-21",
-      "start": "19:30",
-      "end": "21:00",
-      "venue": "LINEヤフー株式会社 大阪グランフロントオフィス（大阪市北区大深町4-20 グランフロント大阪 タワーA 37階）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://smn.connpass.com/event/415033/",
-      "id": 1428,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "Nihongo & English Fun Chat Meetup in Umeda ☕ 楽しく気軽に英会話＆友達作り 梅田 大阪カフェ",
-      "date": "2026-12-21",
-      "start": "19:40",
-      "end": "21:30",
-      "venue": "HUB梅田茶屋町店",
-      "fee": "1500円",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/international-kansaijin-party/events/317681695/",
-      "id": 1515,
-      "added": "2026-12-15"
     },
     {
       "title": "大人のくつろぎスペース 本の森",
@@ -798,6 +655,19 @@
       "added": "2026-12-19"
     },
     {
+      "title": "Osaka Language Exchange: Japanese & Chinese Meetup 大阪日中交流会:中国語を話そう〜",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "end": "13:40",
+      "venue": "AhChoo（大阪市中央区高津3-2-21）",
+      "fee": "500円（ワンドリンクオーダー制）",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/kyotochoha/events/317809744/?eventOrigin=group_upcoming_events",
+      "id": 1588,
+      "added": "2026-12-22"
+    },
+    {
       "title": "出版記念 特別対談 前野隆司×草場一壽 in 大阪",
       "date": "2026-12-26",
       "start": "13:00",
@@ -1032,6 +902,19 @@
       "added": "2026-12-02"
     },
     {
+      "title": "神戸の山にでかけようスタンプラリーを巡る③ 天覧台～摩耶山",
+      "date": "2026-12-27",
+      "start": "09:45",
+      "end": "14:40",
+      "venue": "摩耶ケーブル下駅集合〜六甲ケーブル山上駅解散",
+      "fee": "登山初めての方：無料／登山経験のある方：1,000円",
+      "genre": "ハイキング",
+      "source": "トレイルステーション神戸（トレコ）",
+      "url": "https://kobe-rokko.jp/toreko-eventpage/12%E6%9C%8827%E6%97%A5%EF%BC%88%E6%97%A5%EF%BC%89%E7%A5%9E%E6%88%B8%E3%81%AE%E5%B1%B1%E3%81%AB%E3%81%A7%E3%81%8B%E3%81%91%E3%82%88%E3%81%86%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA/",
+      "id": 1589,
+      "added": "2026-12-22"
+    },
+    {
       "title": "Liberty -おおさか読書会「今年ラスト 本好きが集まる読書会!初心者も安心して参加できます」",
       "date": "2026-12-27",
       "start": "10:00",
@@ -1188,6 +1071,19 @@
       "added": "2026-12-15"
     },
     {
+      "title": "Language exchange event by Ganbatte and Latte",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "end": "17:00",
+      "venue": "Cafe LA（大阪市中央区西心斎橋2-3-7 西井ビルB1F）",
+      "fee": "500円＋1ドリンク注文",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/ganbatteandlatte/events/317636124/?eventOrigin=group_upcoming_events",
+      "id": 1590,
+      "added": "2026-12-22"
+    },
+    {
       "title": "🌐🇯🇵🇺🇸 大阪日英言語交流会 ✨【Japanese & English Language Exchange】",
       "date": "2026-12-27",
       "start": "15:15",
@@ -1318,6 +1214,19 @@
       "added": "2026-12-16"
     },
     {
+      "title": "渡邊洋次郎さんお話し会～オンライン～",
+      "date": "2026-12-29",
+      "start": "14:00",
+      "end": "16:00",
+      "venue": "オンライン（Zoom）",
+      "fee": "無料",
+      "genre": "教育",
+      "source": "エンタク",
+      "url": "https://entaku.school-voice-pj.org/events/ceb7ed2ef0f8",
+      "id": 1585,
+      "added": "2026-12-22"
+    },
+    {
       "title": "OsakaGPT #2.11",
       "date": "2026-12-29",
       "start": "16:00",
@@ -1422,6 +1331,19 @@
       "added": "2026-12-19"
     },
     {
+      "title": "新春・つきたて餅つき体験（第1部）",
+      "date": "2027-01-02",
+      "start": "14:00",
+      "end": "15:00",
+      "venue": "ウッドデザインパーク京都-彩-（京都府京田辺市大住竜王谷9-1）",
+      "fee": "大人（中学生以上）1,500円／小学生1,000円／未就学児（3歳以上）500円",
+      "genre": "ワークショップ",
+      "source": "ウッドデザインパーク京都-彩-",
+      "url": "https://wood-designpark.jp/kyoto/topics/1640-2.html",
+      "id": 1591,
+      "added": "2026-12-22"
+    },
+    {
       "title": "Koun-ji Weekly Saturday Zazen",
       "date": "2027-01-02",
       "start": "20:00",
@@ -1446,6 +1368,45 @@
       "url": "https://dailykyoto.com/en/e/sunday-early-morning-zen-meditation-at-enkouji?d=2026-12-20",
       "id": 1580,
       "added": "2026-12-20"
+    },
+    {
+      "title": "再度山ハイキング Mt. Futatabi Hiking",
+      "date": "2027-01-03",
+      "start": "10:30",
+      "end": "14:40",
+      "venue": "JR元町駅集合〜生田神社解散",
+      "fee": "1000円",
+      "genre": "ハイキング",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/who-wonderful-hiking-organization/events/317656539/?eventOrigin=group_upcoming_events",
+      "id": 1593,
+      "added": "2026-12-22"
+    },
+    {
+      "title": "新春・つきたて餅つき体験（第1部）",
+      "date": "2027-01-03",
+      "start": "14:00",
+      "end": "15:00",
+      "venue": "ウッドデザインパーク京都-彩-（京都府京田辺市大住竜王谷9-1）",
+      "fee": "大人（中学生以上）1,500円／小学生1,000円／未就学児（3歳以上）500円",
+      "genre": "ワークショップ",
+      "source": "ウッドデザインパーク京都-彩-",
+      "url": "https://wood-designpark.jp/kyoto/topics/1640-2.html",
+      "id": 1592,
+      "added": "2026-12-22"
+    },
+    {
+      "title": "問いとダンマ（サンガジャパン連載特別法話会）講師：アチャン・ニャーナラトー師",
+      "date": "2027-01-05",
+      "start": "20:00",
+      "end": "21:30",
+      "venue": "オンライン（Zoom）",
+      "fee": "参加無料",
+      "genre": "仏教",
+      "source": "サンガ新社",
+      "url": "https://samgha-shinsha.jp/seminar-20270105/",
+      "id": 1594,
+      "added": "2026-12-22"
     },
     {
       "title": "よりみち書房（自主企画・本の雑談会）",
@@ -1578,6 +1539,19 @@
       "added": "2026-11-21"
     },
     {
+      "title": "学校をひらく、地域・人がつながる 社会教育連続セミナー #2",
+      "date": "2027-02-12",
+      "start": "20:00",
+      "end": "21:30",
+      "venue": "オンライン（Zoom）",
+      "fee": "無料",
+      "genre": "講座・セミナー",
+      "source": "エンタク",
+      "url": "https://entaku.school-voice-pj.org/events/fea6b228ea65",
+      "id": 1586,
+      "added": "2026-12-22"
+    },
+    {
       "title": "フリースクールはらいふ ９周年企画",
       "date": "2027-02-14",
       "start": "13:00",
@@ -1589,6 +1563,19 @@
       "url": "https://entaku.school-voice-pj.org/events/ac908f9bd40e",
       "id": 958,
       "added": "2026-11-21"
+    },
+    {
+      "title": "学校をひらく、地域・人がつながる 社会教育連続セミナー #3",
+      "date": "2027-02-26",
+      "start": "20:00",
+      "end": "21:30",
+      "venue": "オンライン（Zoom）",
+      "fee": "無料",
+      "genre": "講座・セミナー",
+      "source": "エンタク",
+      "url": "https://entaku.school-voice-pj.org/events/385d84f13ae1",
+      "id": 1587,
+      "added": "2026-12-22"
     },
     {
       "title": "学校DE&Iゼミ 2027春（全5回／1月〜3月）（2027/01/30〜2027/03/20）",
