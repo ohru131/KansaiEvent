@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T21:31:39.202Z",
-  "total": 122,
+  "updatedAt": "2026-12-22T21:30:58.067Z",
+  "total": 123,
   "genres": [
     "IT勉強会",
     "アート",
@@ -22,12 +22,13 @@
     "FabCafe Kyoto",
     "FabCafe Osaka",
     "Facebook",
-    "J-Net21",
     "KOIN",
     "Meetup",
+    "Meetup（Kyoto Tea & Culture Encounters）",
     "Peatix",
     "TECH PLAY",
     "connpass",
+    "お茶と宇治のまち歴史公園",
     "こくちーずプロ",
     "まちライブラリー",
     "ウッドデザインパーク京都-彩-",
@@ -172,136 +173,6 @@
       "source": "connpass",
       "url": "https://aihacklabo.connpass.com/event/412154/",
       "id": 458
-    },
-    {
-      "title": "大人のくつろぎスペース 本の森",
-      "date": "2026-12-22",
-      "start": "13:30",
-      "end": "14:30",
-      "venue": "阿倍野図書館 多目的室",
-      "fee": "無料",
-      "genre": "読書会",
-      "source": "大阪市立図書館",
-      "url": "https://www.oml.city.osaka.lg.jp/key/2026/68_2026112402.html",
-      "id": 1435,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "令和8年度　DX推進セミナー",
-      "date": "2026-12-22",
-      "start": "14:00",
-      "end": "15:30",
-      "venue": "堺市産業振興センター・オンライン",
-      "fee": "無料",
-      "genre": "講座・セミナー",
-      "source": "J-Net21",
-      "url": "https://j-net21.smrj.go.jp/snavi/articles/194956",
-      "id": 1455,
-      "added": "2026-12-11"
-    },
-    {
-      "title": "梅田らへんプログラミング同好会 3",
-      "date": "2026-12-22",
-      "start": "18:30",
-      "end": "20:30",
-      "venue": "大阪府大阪市北区鶴野町1−5（参加者に詳細連絡）",
-      "fee": "無料",
-      "genre": "交流会",
-      "source": "connpass",
-      "url": "https://umeda.connpass.com/event/415989/",
-      "id": 1459,
-      "added": "2026-12-12"
-    },
-    {
-      "title": "第17回大阪ホームレスクリスマスパーティ～路上とともに歩んだ20年、希望をつむぐクリスマス～",
-      "date": "2026-12-22",
-      "start": "18:30",
-      "end": "20:30",
-      "venue": "大阪市中央公会堂 中集会室",
-      "fee": "大人4,500円、学生1,000円",
-      "genre": "交流会",
-      "source": "Peatix",
-      "url": "https://peatix.com/event/5246858",
-      "id": 1465,
-      "added": "2026-12-12"
-    },
-    {
-      "title": "TSKaigi Mashup Kansai #3 関西でもやるぞ！忘年会トーク会",
-      "date": "2026-12-22",
-      "start": "19:00",
-      "end": "21:30",
-      "venue": "株式会社サイバーエージェント 大阪支社（大阪市北区小松原町2-4 大阪富国生命ビル18階）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://tskaigi.connpass.com/event/414891/",
-      "id": 1431,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "Raycast Meetup Japan @ Kansai #1 〜もくもくRaycast〜",
-      "date": "2026-12-22",
-      "start": "19:00",
-      "end": "20:30",
-      "venue": "Serendie Street Osaka（大阪市北区大深町4-20 グランフロント大阪 タワーA 18階）",
-      "fee": "無料",
-      "genre": "作業会",
-      "source": "connpass",
-      "url": "https://raycast-osaka.connpass.com/event/415493/",
-      "id": 1432,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "【Rubyist以外の方、プログラミング初心者もOK】AKASHI.rb Meetup #26",
-      "date": "2026-12-22",
-      "start": "19:10",
-      "end": "21:00",
-      "venue": "いいオフィス明石 AreaDrive（兵庫県明石市本町1-2-33 興生ビル4F）",
-      "fee": "500円",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://akashi-rb.connpass.com/event/414184/",
-      "id": 1433,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "[JP_Stripes 大阪 x LINE DC] Stripe と LINE で何ができる？",
-      "date": "2026-12-22",
-      "start": "19:30",
-      "end": "21:30",
-      "venue": "LINEヤフー株式会社 大阪オフィス（大阪市北区大深町4-20 グランフロント大阪 タワーA 37階）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://jpstripes.connpass.com/event/414652/",
-      "id": 1434,
-      "added": "2026-12-09"
-    },
-    {
-      "title": "【大阪開催】「C++23 コア言語機能」読書会vol8",
-      "date": "2026-12-22",
-      "start": "19:30",
-      "end": "21:00",
-      "venue": "コナミ大阪スタジオ イベントホール（大阪梅田ツインタワーズ・サウス23階）",
-      "fee": "無料",
-      "genre": "IT勉強会",
-      "source": "connpass",
-      "url": "https://cpp-osaka.connpass.com/event/416289/",
-      "id": 1506,
-      "added": "2026-12-15"
-    },
-    {
-      "title": "社会教育連続セミナーが1月からスタート！【エンタク内限定・0回目やります】",
-      "date": "2026-12-22",
-      "start": "20:00",
-      "end": "21:30",
-      "venue": "オンライン（Zoom）",
-      "fee": "無料",
-      "genre": "講座・セミナー",
-      "source": "エンタク",
-      "url": "https://entaku.school-voice-pj.org/events/71bd857dc16d",
-      "id": 1189,
-      "added": "2026-12-01"
     },
     {
       "title": "ひろみんとアソボーッ！",
@@ -473,6 +344,32 @@
       "added": "2026-12-12"
     },
     {
+      "title": "New!🇯🇵 Nihongo Meetup – Every Thursday in Kyoto",
+      "date": "2026-12-24",
+      "start": "18:00",
+      "end": "19:30",
+      "venue": "KYOTO LAUNDRY CAFE",
+      "fee": "500円（ドリンクバー希望者は＋500円）",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/local-kyoto-english-meetup/events/317640820/",
+      "id": 1595,
+      "added": "2026-12-23"
+    },
+    {
+      "title": "KaiRA2026年後期第5回輪読会",
+      "date": "2026-12-24",
+      "start": "18:40",
+      "end": "21:00",
+      "venue": "京都大学文学部第５講義室（京都市左京区吉田本町）・オンライン併用",
+      "fee": "無料",
+      "genre": "読書会",
+      "source": "connpass",
+      "url": "https://kaira-thesis-reading.connpass.com/event/416972/",
+      "id": 1596,
+      "added": "2026-12-23"
+    },
+    {
       "title": "敷居の低いジャズ広場♪",
       "date": "2026-12-24",
       "start": "19:00",
@@ -614,6 +511,19 @@
       "url": "https://www.meetup.com/ja-JP/kyoto-comedy/events/dhzlbvyjcnbfc/",
       "id": 320,
       "added": "2026-12-19"
+    },
+    {
+      "title": "「入門 継続的デリバリー」読書会 #18",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "10:20",
+      "venue": "オンライン",
+      "fee": "無料",
+      "genre": "読書会",
+      "source": "connpass",
+      "url": "https://study-group.connpass.com/event/416130/",
+      "id": 1597,
+      "added": "2026-12-23"
     },
     {
       "title": "📸 交流会 ＆ フォトウォーク / Make friends & Photowalk Meetup",
@@ -1110,6 +1020,19 @@
       "added": "2026-12-19"
     },
     {
+      "title": "Board Game Party in Kyoto – Play, Chat & Make Friends!",
+      "date": "2026-12-27",
+      "start": "16:00",
+      "end": "17:30",
+      "venue": "KYOTO LAUNDRY CAFE",
+      "fee": "500円＋カフェでの1オーダー",
+      "genre": "交流会",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/local-kyoto-english-meetup/events/317641070/",
+      "id": 1598,
+      "added": "2026-12-23"
+    },
+    {
       "title": "トークセッション「未来の劇場は、都市と社会の「OS」になれるか？」（JAMUS！ in OSAKA）",
       "date": "2026-12-27",
       "start": "17:00",
@@ -1121,6 +1044,19 @@
       "url": "https://nexus.jpasn.net/jamus",
       "id": 1565,
       "added": "2026-12-19"
+    },
+    {
+      "title": "Nabe Party in Kyoto – Japanese Hot Pot & New Friends!",
+      "date": "2026-12-27",
+      "start": "17:00",
+      "end": "20:00",
+      "venue": "KYOTO LAUNDRY CAFE",
+      "fee": "2,000円（食事・ドリンク込み）",
+      "genre": "交流会",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/local-kyoto-english-meetup/events/317637433/",
+      "id": 1599,
+      "added": "2026-12-23"
     },
     {
       "title": "Meeting in Osaka Umeda (English and Japanese)",
@@ -1201,6 +1137,19 @@
       "added": "2026-12-19"
     },
     {
+      "title": "日本語で話そう❗️Speak Japanese every Monday!",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "end": "20:00",
+      "venue": "Cafe Neighbors",
+      "fee": "200円（＋ワンドリンクオーダー）",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-jp/kyoto-international-friends-meetup-group/events/xqskbvyjcqblc/",
+      "id": 1600,
+      "added": "2026-12-23"
+    },
+    {
       "title": "はじめての哲学対話 in 大阪 第5回「人格者とは?」",
       "date": "2026-12-29",
       "start": null,
@@ -1238,6 +1187,19 @@
       "url": "https://osakagpt.connpass.com/event/414166/",
       "id": 1545,
       "added": "2026-12-16"
+    },
+    {
+      "title": "【12/29】我逢人 国際交流カフェ in 墨染｜Japanese & English Language Exchange",
+      "date": "2026-12-29",
+      "start": "16:00",
+      "end": "18:00",
+      "venue": "ムーラン墨染店",
+      "fee": "500円",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/ja-JP/我逢人-京都伏見-gahojin-fushimi-language-exchange/events/317781751/",
+      "id": 1601,
+      "added": "2026-12-23"
     },
     {
       "title": "🥂Year End Celebration💓Osaka International Party 20s & 30s 🤩 大阪 国際交流パーティー 心斎橋",
@@ -1292,6 +1254,19 @@
       "added": "2026-12-01"
     },
     {
+      "title": "New!🇯🇵 Nihongo Meetup – Every Thursday in Kyoto",
+      "date": "2026-12-31",
+      "start": "18:00",
+      "end": "19:30",
+      "venue": "KYOTO LAUNDRY CAFE",
+      "fee": "500円（ドリンクバー希望者は＋500円）",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/ja-JP/blending_community_kyoto-english-meetup/events/kkdhwtyjcqbpc/",
+      "id": 1602,
+      "added": "2026-12-23"
+    },
+    {
       "title": "Osaka New Year Meetup: COUNTDOWN PARTY 🎉 @ Honmachi Bar with Free Gifts! 🎁",
       "date": "2026-12-31",
       "start": "21:15",
@@ -1303,6 +1278,19 @@
       "url": "https://www.meetup.com/ja-jp/international-kansaijin-party/events/317466328/",
       "id": 1570,
       "added": "2026-12-20"
+    },
+    {
+      "title": "お正月元日限定体験『抹茶de書初め』",
+      "date": "2027-01-01",
+      "start": "11:15",
+      "end": "11:55",
+      "venue": "お茶と宇治のまち歴史公園 茶づな",
+      "fee": "2,200円",
+      "genre": "ワークショップ",
+      "source": "お茶と宇治のまち歴史公園",
+      "url": "https://uji-chazuna.kyoto/event/4079/",
+      "id": 1603,
+      "added": "2026-12-23"
     },
     {
       "title": "💓Hang out Night Clubbing Experience Meetup Kyoto🍸ALL U CAN DRINK Voyager Party",
@@ -1381,6 +1369,32 @@
       "url": "https://www.meetup.com/who-wonderful-hiking-organization/events/317656539/?eventOrigin=group_upcoming_events",
       "id": 1593,
       "added": "2026-12-22"
+    },
+    {
+      "title": "🎍New Year🧧Minduful Tea Ceremony🍵&Resolutions📝",
+      "date": "2027-01-03",
+      "start": "10:30",
+      "end": "12:00",
+      "venue": "MANDARACHA - 曼荼羅茶",
+      "fee": "2,000円",
+      "genre": "ワークショップ",
+      "source": "Meetup（Kyoto Tea & Culture Encounters）",
+      "url": "https://www.meetup.com/ja-JP/ja-JP/events-at-mandaracha/events/317832934/",
+      "id": 1604,
+      "added": "2026-12-23"
+    },
+    {
+      "title": "⛩️ Hatsumode🎍 Karuta Ceremony & Beautiful Kimono👘 Shrines & Temples in Kyoto✨",
+      "date": "2027-01-03",
+      "start": "12:40",
+      "end": "16:15",
+      "venue": "八坂神社 北門鳥居",
+      "fee": "1,000円",
+      "genre": "交流会",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/will_osaka/events/317743841/",
+      "id": 1605,
+      "added": "2026-12-23"
     },
     {
       "title": "新春・つきたて餅つき体験（第1部）",
