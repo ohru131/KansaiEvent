@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T21:33:56.823Z",
-  "total": 107,
+  "updatedAt": "2026-12-28T21:37:00.762Z",
+  "total": 121,
   "genres": [
     "IT勉強会",
     "アート",
@@ -19,8 +19,10 @@
     "Atelier hitoyo",
     "Daily Kyoto",
     "Doorkeeper",
+    "FabCafe Kyoto",
     "FabCafe Osaka",
     "Facebook",
+    "KANDAI Me RISE",
     "KOIN",
     "Meetup",
     "Meetup（Kyoto Tea & Culture Encounters）",
@@ -31,12 +33,16 @@
     "お茶と宇治のまち歴史公園",
     "こくちーずプロ",
     "まちのZINEフェス",
-    "まちライブラリー",
+    "アネモネワークショップ",
     "ウッドデザインパーク京都-彩-",
     "エンタク",
     "サンガ新社",
+    "一光寺・法妙",
+    "京都市",
     "京都精華大学",
+    "仏陀倶楽部",
     "令和哲学カフェ公式ページ",
+    "哲学カフェnagahama",
     "哲学カフェ勉強会（うだうだ）公式ページ",
     "大阪市立図書館",
     "妙心寺春光院公式ページ",
@@ -174,58 +180,6 @@
       "source": "connpass",
       "url": "https://aihacklabo.connpass.com/event/412154/",
       "id": 458
-    },
-    {
-      "title": "令和の不登校を学ぼう！ゆらゆら～ん",
-      "date": "2026-12-28",
-      "start": "11:00",
-      "end": "12:30",
-      "venue": "まちライブラリー＠もりのみやキューズモール",
-      "fee": "1,000円",
-      "genre": "教育",
-      "source": "まちライブラリー",
-      "url": "https://www.facebook.com/events/1457517985716009",
-      "id": 1543,
-      "added": "2026-12-16"
-    },
-    {
-      "title": "【12/28】我逢人 国際交流カフェ in 墨染｜Japanese & English Language Exchange",
-      "date": "2026-12-28",
-      "start": "16:00",
-      "end": "18:00",
-      "venue": "ムーラン墨染店",
-      "fee": "500円",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/ja-JP/ja-JP/我逢人-京都伏見-gahojin-fushimi-language-exchange/events/317781753/",
-      "id": 1520,
-      "added": "2026-12-15"
-    },
-    {
-      "title": "ワークショップ「THEATER RE:CREATION 2036 / ようこそ、2036年の劇場へ」（JAMUS！ in OSAKA）",
-      "date": "2026-12-28",
-      "start": "16:00",
-      "end": "17:40",
-      "venue": "扇町ミュージアムキューブ CUBE03",
-      "fee": "無料（要事前申込・先着順）",
-      "genre": "ワークショップ",
-      "source": "FabCafe Osaka",
-      "url": "https://nexus.jpasn.net/jamus",
-      "id": 1566,
-      "added": "2026-12-19"
-    },
-    {
-      "title": "日本語で話そう❗️Speak Japanese every Monday!",
-      "date": "2026-12-28",
-      "start": "18:00",
-      "end": "20:00",
-      "venue": "Cafe Neighbors",
-      "fee": "200円（＋ワンドリンクオーダー）",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/ja-jp/kyoto-international-friends-meetup-group/events/xqskbvyjcqblc/",
-      "id": 1600,
-      "added": "2026-12-23"
     },
     {
       "title": "はじめての哲学対話 in 大阪 第5回「人格者とは?」",
@@ -540,6 +494,19 @@
       "added": "2026-12-26"
     },
     {
+      "title": "🎍 Osaka New Year's International Meetup in Umeda 🤩🍬 国際交流パーティー 梅田",
+      "date": "2027-01-03",
+      "start": "18:20",
+      "end": "20:30",
+      "venue": "HUB 梅田茶屋町店 2F",
+      "fee": "800円（公式サイト事前決済／当日支払いは1,000〜2,000円）",
+      "genre": "交流会",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-jp/make-friends-kansai/events/ktgkcvykccbfb/",
+      "id": 1672,
+      "added": "2026-12-29"
+    },
+    {
       "title": "日本語で話そう❗️Speak Japanese every Monday!",
       "date": "2027-01-04",
       "start": "18:00",
@@ -605,6 +572,58 @@
       "added": "2026-12-22"
     },
     {
+      "title": "【デジタル刺繍ミシン講習会】2027.1.6 (水) 12:00-",
+      "date": "2027-01-06",
+      "start": "12:00",
+      "end": "13:00",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1673,
+      "added": "2026-12-29"
+    },
+    {
+      "title": "【デジタル刺繍ミシン講習会】2027.1.6 (水) 13:30-",
+      "date": "2027-01-06",
+      "start": "13:30",
+      "end": "14:30",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1674,
+      "added": "2026-12-29"
+    },
+    {
+      "title": "【レーザーカッター講習会】2027.1.6 (水) 15:30-",
+      "date": "2027-01-06",
+      "start": "15:30",
+      "end": "16:30",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1675,
+      "added": "2026-12-29"
+    },
+    {
+      "title": "【レーザーカッター講習会】2027.1.6 (水) 17:00-",
+      "date": "2027-01-06",
+      "start": "17:00",
+      "end": "18:00",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1676,
+      "added": "2026-12-29"
+    },
+    {
       "title": "【1/6】我逢人｜人との出逢いで人生に彩りを｜Japanese & English Language Exchange",
       "date": "2027-01-06",
       "start": "18:00",
@@ -629,6 +648,19 @@
       "url": "https://dxdojo.connpass.com/event/417051/",
       "id": 1618,
       "added": "2026-12-25"
+    },
+    {
+      "title": "書くための静寂｜Kyoto Writers Oasis",
+      "date": "2027-01-06",
+      "start": "19:00",
+      "end": "20:15",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "1,000円（1ドリンク付）",
+      "genre": "作業会",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5275465",
+      "id": 1677,
+      "added": "2026-12-29"
     },
     {
       "title": "🎈\"Solo Going\" Osaka International Party🗾Mingle, Drinks & Fun! 心斎橋 国際交流パーティー大阪",
@@ -787,6 +819,19 @@
       "added": "2026-12-26"
     },
     {
+      "title": "哲学カフェnagahama（テーマ「友達」）",
+      "date": "2027-01-08",
+      "start": "19:00",
+      "end": null,
+      "venue": "長浜まちづくりセンター（さざなみタウン）",
+      "fee": "500円（18歳以下無料）",
+      "genre": "哲学対話",
+      "source": "哲学カフェnagahama",
+      "url": "https://ameblo.jp/cotton0806/entry-12987732773.html",
+      "id": 1678,
+      "added": "2026-12-29"
+    },
+    {
       "title": "＼ LT会 × Tech night ／ Vol.24",
       "date": "2027-01-08",
       "start": "19:15",
@@ -824,6 +869,19 @@
       "url": "https://hitoyo.kyoto.jp/culture/gion-science-salon/",
       "id": 1634,
       "added": "2026-12-26"
+    },
+    {
+      "title": "読書感想共有会～新しい発見と対話の時間～ #13",
+      "date": "2027-01-08",
+      "start": "20:00",
+      "end": "21:30",
+      "venue": "オンライン",
+      "fee": "無料",
+      "genre": "読書会",
+      "source": "connpass",
+      "url": "https://mit.connpass.com/event/416799/",
+      "id": 1679,
+      "added": "2026-12-29"
     },
     {
       "title": "澤田稔さんと次期学習指導要領について話す会｜エンタクフォーラム延長戦",
@@ -904,6 +962,19 @@
       "added": "2026-12-26"
     },
     {
+      "title": "【デジタルスクリーン製版機講習会】2027.1.9 (土) 12:00-",
+      "date": "2027-01-09",
+      "start": "12:00",
+      "end": "13:00",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1680,
+      "added": "2026-12-29"
+    },
+    {
       "title": "もくもく会",
       "date": "2027-01-09",
       "start": "13:00",
@@ -930,6 +1001,19 @@
       "added": "2026-12-26"
     },
     {
+      "title": "【デジタル刺繍ミシン講習会】2027.1.9 (土) 13:30-",
+      "date": "2027-01-09",
+      "start": "13:30",
+      "end": "14:30",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1681,
+      "added": "2026-12-29"
+    },
+    {
       "title": "新年もくもく会",
       "date": "2027-01-09",
       "start": "14:00",
@@ -943,6 +1027,45 @@
       "added": "2026-12-26"
     },
     {
+      "title": "京のまちづくり史講座 第7回「京都食堂という風景-まちに根づいた麺類・丼物の文化-」",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "end": "17:00",
+      "venue": "京都市景観・まちづくりセンター ワークショップルーム",
+      "fee": "1,000円（学生500円）",
+      "genre": "講座・セミナー",
+      "source": "京都市",
+      "url": "https://www.city.kyoto.lg.jp/tokei/page/0000360889.html",
+      "id": 1682,
+      "added": "2026-12-29"
+    },
+    {
+      "title": "やさしい仏教講座 第1回「仏教って何だろう」",
+      "date": "2027-01-09",
+      "start": "14:00",
+      "end": "17:00",
+      "venue": "オンライン（Zoom）",
+      "fee": "3,000円",
+      "genre": "仏教",
+      "source": "仏陀倶楽部",
+      "url": "https://www.buddhaclub.org/yasashii-bukkyo/",
+      "id": 1683,
+      "added": "2026-12-29"
+    },
+    {
+      "title": "【レーザーカッター講習会】2027.1.9 (土) 15:30-",
+      "date": "2027-01-09",
+      "start": "15:30",
+      "end": "16:30",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1684,
+      "added": "2026-12-29"
+    },
+    {
       "title": "Collaboration with picturebook writers!!アートワークショップ～Storybook cafe Art Workshop～",
       "date": "2027-01-09",
       "start": "16:00",
@@ -954,6 +1077,19 @@
       "url": "https://www.meetup.com/ja-JP/ja-JP/storybook_community/events/317787350/",
       "id": 1636,
       "added": "2026-12-26"
+    },
+    {
+      "title": "【レーザーカッター講習会】2027.1.9 (土) 17:00-",
+      "date": "2027-01-09",
+      "start": "17:00",
+      "end": "18:00",
+      "venue": "FabCafe Kyoto (MTRL KYOTO)",
+      "fee": "4,500円（税込・来店時レジ払い）",
+      "genre": "ワークショップ",
+      "source": "FabCafe Kyoto",
+      "url": "https://countrylife.peatix.com/us/event/5313808",
+      "id": 1685,
+      "added": "2026-12-29"
     },
     {
       "title": "【神戸・三宮】生成AI実践会｜今年、AIと一緒に始めたいことは何ですか？ #25",
@@ -1021,6 +1157,19 @@
       "added": "2026-12-28"
     },
     {
+      "title": "【第110回 大阪・在家仏教塾】",
+      "date": "2027-01-10",
+      "start": "10:00",
+      "end": "13:00",
+      "venue": "大東市平野屋1-4-1 1F（空手道場内）／オンライン",
+      "fee": "初回10,000円／2回目以降5,000円",
+      "genre": "仏教",
+      "source": "一光寺・法妙",
+      "url": "https://ameblo.jp/beauty-acupuncture/entry-12988703744.html",
+      "id": 1686,
+      "added": "2026-12-29"
+    },
+    {
       "title": "第20回本願寺史料研究所公開講座",
       "date": "2027-01-10",
       "start": "12:30",
@@ -1045,6 +1194,19 @@
       "url": "https://suip-kansai.connpass.com/event/417315/",
       "id": 1663,
       "added": "2026-12-28"
+    },
+    {
+      "title": "短編小説読書会（2027年1月10日）",
+      "date": "2027-01-10",
+      "start": "13:30",
+      "end": "15:00",
+      "venue": "関西大学梅田キャンパス2階 スタートアップカフェ大阪",
+      "fee": "330円",
+      "genre": "読書会",
+      "source": "KANDAI Me RISE",
+      "url": "https://kandai-merise.jp/event/5281/",
+      "id": 1687,
+      "added": "2026-12-29"
     },
     {
       "title": "会話を楽しもう！番外編４　Nスぺを見てからの哲学カフェ(という名の雑談会)",
@@ -1125,6 +1287,19 @@
       "added": "2026-12-28"
     },
     {
+      "title": "SHOGEN×山下完和『不格好で心地よい世界』出版記念イベント",
+      "date": "2027-01-11",
+      "start": "12:30",
+      "end": "15:30",
+      "venue": "京都教育文化センター ホール",
+      "fee": "5,500円（講演会のみ・税込）",
+      "genre": "アート",
+      "source": "アネモネワークショップ",
+      "url": "https://anemoneworkshop.com/products/detail/824",
+      "id": 1688,
+      "added": "2026-12-29"
+    },
+    {
       "title": "新年LT大会 〜2027年のLLMとウェブ技術を肴に",
       "date": "2027-01-11",
       "start": "14:00",
@@ -1162,6 +1337,19 @@
       "url": "https://peatix.com/event/5339224",
       "id": 1671,
       "added": "2026-12-28"
+    },
+    {
+      "title": "SIDE B at FabCafe Osaka",
+      "date": "2027-01-12",
+      "start": "19:00",
+      "end": "20:30",
+      "venue": "FabCafe Osaka（南森町）",
+      "fee": "2,000円＋ワンドリンク代別途",
+      "genre": "作業会",
+      "source": "FabCafe Osaka",
+      "url": "https://sideb-offline.com/events/2027-01-12-fabcafe-osaka",
+      "id": 1689,
+      "added": "2026-12-29"
     },
     {
       "title": "KOINの森 アイデア相談窓口（杉原 惠 氏）",
