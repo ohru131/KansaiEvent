@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T21:28:13.305Z",
-  "total": 132,
+  "updatedAt": "2026-12-31T21:31:05.998Z",
+  "total": 141,
   "genres": [
     "IT勉強会",
     "アート",
@@ -33,6 +33,7 @@
     "ZINEフェス",
     "connpass",
     "お茶と宇治のまち歴史公園",
+    "こくちーずプロ",
     "まちのZINEフェス",
     "まちライブラリー",
     "みのお山なみネット",
@@ -44,6 +45,7 @@
     "京都市",
     "京都市（学藝カフェ）",
     "京都精華大学",
+    "京都芸術センター",
     "仏陀倶楽部",
     "令和哲学カフェ公式ページ",
     "哲学カフェnagahama",
@@ -187,32 +189,6 @@
       "id": 458
     },
     {
-      "title": "New!🇯🇵 Nihongo Meetup – Every Thursday in Kyoto",
-      "date": "2026-12-31",
-      "start": "18:00",
-      "end": "19:30",
-      "venue": "KYOTO LAUNDRY CAFE",
-      "fee": "500円（ドリンクバー希望者は＋500円）",
-      "genre": "語学交流",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/ja-JP/ja-JP/blending_community_kyoto-english-meetup/events/kkdhwtyjcqbpc/",
-      "id": 1602,
-      "added": "2026-12-23"
-    },
-    {
-      "title": "Osaka New Year Meetup: COUNTDOWN PARTY 🎉 @ Honmachi Bar with Free Gifts! 🎁",
-      "date": "2026-12-31",
-      "start": "21:15",
-      "end": "00:15",
-      "venue": "実乃里 de バル 1階（Osaka Granbell Hotel内）",
-      "fee": "1,000円（オンライン事前決済）",
-      "genre": "交流会",
-      "source": "Meetup",
-      "url": "https://www.meetup.com/ja-jp/international-kansaijin-party/events/317466328/",
-      "id": 1570,
-      "added": "2026-12-20"
-    },
-    {
       "title": "お正月元日限定体験『抹茶de書初め』",
       "date": "2027-01-01",
       "start": "11:15",
@@ -302,6 +278,19 @@
       "url": "https://www.meetup.com/ja-jp/welcomejapan/events/317871015/",
       "id": 1606,
       "added": "2026-12-24"
+    },
+    {
+      "title": "🎆 Shuffle & Mingle Global Meetup in Osaka, Honmachi チョコ🎁 国際交流パーティー 大阪 本町 🍻",
+      "date": "2027-01-02",
+      "start": "19:40",
+      "end": "22:00",
+      "venue": "Minori de Bar 1F（Osaka Granbell Hotel内、大阪市中央区北久宝寺町2-6-7）",
+      "fee": "750円〜2,000円（予約方法により異なる、ドリンク別）",
+      "genre": "交流会",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/ja-JP/ja-JP/international-kansaijin-party/events/kbwtbvykccbdb/",
+      "id": 1709,
+      "added": "2027-01-01"
     },
     {
       "title": "Koun-ji Weekly Saturday Zazen",
@@ -863,6 +852,19 @@
       "added": "2026-12-28"
     },
     {
+      "title": "新年度に向けた学級づくり・生徒指導 大作戦in京都",
+      "date": "2027-01-09",
+      "start": "09:30",
+      "end": "16:30",
+      "venue": "京都教育文化センター（京都市左京区聖護院川原町4-13 1階）",
+      "fee": "4,000円（一般）／学生2,000円、半日参加2,000円",
+      "genre": "教育",
+      "source": "こくちーずプロ",
+      "url": "https://www.kokuchpro.com/event/na_tsu_hu_ta_2027/",
+      "id": 1710,
+      "added": "2027-01-01"
+    },
+    {
       "title": "1/9土. 大阪プログラミング初心者、IT系相談の日&もくもく会 in 大阪天満橋コーボックス",
       "date": "2027-01-09",
       "start": "10:00",
@@ -1173,6 +1175,32 @@
       "url": "https://www.eveco.me/en/events/1160-20270110-1",
       "id": 1697,
       "added": "2026-12-30"
+    },
+    {
+      "title": "STUDIO OPEN DAY 2027 Winter",
+      "date": "2027-01-10",
+      "start": "10:30",
+      "end": "19:00",
+      "venue": "京都芸術センター",
+      "fee": "無料（一部有料：300円の共同炊事場あり）",
+      "genre": "ワークショップ",
+      "source": "京都芸術センター",
+      "url": "https://www.kac.or.jp/events/2027010910/",
+      "id": 1711,
+      "added": "2027-01-01"
+    },
+    {
+      "title": "Language Exchange: Japanese × English🌏 Let's Make Friends at Umeda, Osaka Cafe☕",
+      "date": "2027-01-10",
+      "start": "12:00",
+      "end": "14:15",
+      "venue": "Cafenne / カフェーヌ（大阪市北区芝田2-5-12 長岡ビル）",
+      "fee": "600円（早割500円）＋1ドリンク800円",
+      "genre": "語学交流",
+      "source": "Meetup",
+      "url": "https://www.meetup.com/will_osaka/events/317477086/?eventOrigin=group_similar_events",
+      "id": 1712,
+      "added": "2027-01-01"
     },
     {
       "title": "第20回本願寺史料研究所公開講座",
@@ -1487,6 +1515,19 @@
       "added": "2026-12-30"
     },
     {
+      "title": "Japan Datadog User Group Meetup#26@大阪",
+      "date": "2027-01-13",
+      "start": "18:00",
+      "end": "20:00",
+      "venue": "WeWork 御堂筋フロンティア（大阪市北区曽根崎新地1-13-22 御堂筋フロントタワー 1F）",
+      "fee": "無料",
+      "genre": "IT勉強会",
+      "source": "connpass",
+      "url": "https://datadog-jp.connpass.com/event/415396/",
+      "id": 1713,
+      "added": "2027-01-01"
+    },
+    {
       "title": "対話から学ぶ「学藝カフェ」 第5回イベント",
       "date": "2027-01-13",
       "start": "18:30",
@@ -1500,6 +1541,58 @@
       "added": "2026-12-30"
     },
     {
+      "title": "関西で３社がお届けする AWS re:Invent 2026 参加報告イベント！",
+      "date": "2027-01-13",
+      "start": "18:30",
+      "end": "21:00",
+      "venue": "フェンリル株式会社 大阪本社（グランフロント大阪 タワーB 12F）",
+      "fee": "無料",
+      "genre": "IT勉強会",
+      "source": "connpass",
+      "url": "https://forgevision.connpass.com/event/415808/",
+      "id": 1714,
+      "added": "2027-01-01"
+    },
+    {
+      "title": "【水曜のDX道場】「あの件どうなった？」を減らす！AIによるタスク管理を社内に導入した話",
+      "date": "2027-01-13",
+      "start": "18:30",
+      "end": "19:30",
+      "venue": "コミュニティスペース5.6（大阪市北区本庄東1-18-8）",
+      "fee": "無料",
+      "genre": "IT勉強会",
+      "source": "connpass",
+      "url": "https://dxdojo.connpass.com/event/417053/",
+      "id": 1715,
+      "added": "2027-01-01"
+    },
+    {
+      "title": "2027新年会 今年の抱負LT会【シナマケミートアップ #18】",
+      "date": "2027-01-13",
+      "start": "19:00",
+      "end": "21:00",
+      "venue": "シナジーマーケティング株式会社（大阪市北区堂島1-6-20 堂島アバンザ21F）",
+      "fee": "無料",
+      "genre": "IT勉強会",
+      "source": "connpass",
+      "url": "https://synergy-marketing.connpass.com/event/415823/",
+      "id": 1716,
+      "added": "2027-01-01"
+    },
+    {
+      "title": "【大阪】KANSAI AI PUB（関西×人工知能×場）2027/01/13 #AIMTG",
+      "date": "2027-01-13",
+      "start": "19:45",
+      "end": "22:00",
+      "venue": "コミュニティスペース5.6（大阪市北区本庄東1丁目18番8号）",
+      "fee": "一般500円／学生無料／登壇無料",
+      "genre": "交流会",
+      "source": "connpass",
+      "url": "https://deep-learning-osaka.connpass.com/event/415787/",
+      "id": 1717,
+      "added": "2027-01-01"
+    },
+    {
       "title": "AIミーティング 2027/01/13 #Muse #dots #セキュリティ",
       "date": "2027-01-13",
       "start": "20:00",
@@ -1511,6 +1604,32 @@
       "url": "https://osaka-driven-dev.connpass.com/event/415786/",
       "id": 1708,
       "added": "2026-12-30"
+    },
+    {
+      "title": "読書会『満願』",
+      "date": "2027-01-14",
+      "start": "10:00",
+      "end": "11:30",
+      "venue": "中央図書館 5階 中会議室",
+      "fee": "参加費不明",
+      "genre": "読書会",
+      "source": "大阪市立図書館",
+      "url": "https://www.oml.city.osaka.lg.jp/key/2025/1006_2026120101.html",
+      "id": 1718,
+      "added": "2027-01-01"
+    },
+    {
+      "title": "もくもく会＆第51回Code for SUITA定例会",
+      "date": "2027-01-14",
+      "start": "18:00",
+      "end": "21:00",
+      "venue": "ラコルタ（吹田市津雲台1-2-1 千里ニュータウンプラザ6階）",
+      "fee": "無料",
+      "genre": "作業会",
+      "source": "connpass",
+      "url": "https://c4suita.connpass.com/event/417286/",
+      "id": 1719,
+      "added": "2027-01-01"
     },
     {
       "title": "著者がひらく、みんなで話す BOOK CLUB『はじめての学校DE&I』",
